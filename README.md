@@ -1,4 +1,4 @@
-Tawa Backend - Minimal Spring Boot backend
+Tawa Food Kit App Backend - Minimal Spring Boot backend 
 ------------------------------------------------
 How to run (requires Java 17 and Maven):
 
